@@ -1,0 +1,41 @@
+\begin{table}[h]
+\centering
+\begin{tabular}{|c|c|c|c|}
+\hline
+\textbf{Trial} & \textbf{Layer Configuration} & \textbf{Embedding Model} & \textbf{Accuracy} \\ \hline
+1 & [128, 64, 32] & word2vec-google-news-300.kv & 77.6748\% \\ \hline
+2 & [128, 64, 32] & glove-twitter-50.kv & 74.7688\% \\ \hline
+3 & [128, 64, 32] & glove-twitter-100.kv & 77.1936\% \\ \hline
+4 & [128, 64, 32] & glove-twitter-200.kv & 78.5216\% \\ \hline
+5 & [128, 64, 16] & word2vec-google-news-300.kv & 77.6795\% \\ \hline
+6 & [128, 64, 16] & glove-twitter-50.kv & 74.6226\% \\ \hline
+7 & [128, 64, 16] & glove-twitter-100.kv & 77.2408\% \\ \hline
+8 & [128, 64, 16] & glove-twitter-200.kv & 78.5970\% \\ \hline
+9 & [64, 32, 16, 8] & word2vec-google-news-300.kv & 77.5545\% \\ \hline
+10 & [64, 32, 16, 8] & glove-twitter-50.kv & 74.5235\% \\ \hline
+11 & [64, 32, 16, 8] & glove-twitter-100.kv & 76.9247\% \\ \hline
+12 & [64, 32, 16, 8] & glove-twitter-200.kv & 78.5098\% \\ \hline
+13 & [64, 32, 16] & word2vec-google-news-300.kv & 77.4059\% \\ \hline
+14 & [64, 32, 16] & glove-twitter-50.kv & 74.7287\% \\ \hline
+15 & [64, 32, 16] & glove-twitter-100.kv & 76.9483\% \\ \hline
+16 & [64, 32, 16] & glove-twitter-200.kv & 78.4933\% \\ \hline
+17 & [64, 32] & word2vec-google-news-300.kv & 77.4767\% \\ \hline
+18 & [64, 32] & glove-twitter-50.kv & 74.5754\% \\ \hline
+19 & [64, 32] & glove-twitter-100.kv & 77.1040\% \\ \hline
+20 & [64, 32] & glove-twitter-200.kv & 78.4249\% \\ \hline
+21 & [32, 16, 8, 4] & word2vec-google-news-300.kv & 50.0024\% \\ \hline
+22 & [32, 16, 8, 4] & glove-twitter-50.kv & 74.1320\% \\ \hline
+23 & [32, 16, 8, 4] & glove-twitter-100.kv & 76.4412\% \\ \hline
+24 & [32, 16, 8, 4] & glove-twitter-200.kv & 78.2621\% \\ \hline
+25 & [32, 16, 8] & word2vec-google-news-300.kv & 76.9341\% \\ \hline
+26 & [32, 16, 8] & glove-twitter-50.kv & 74.4504\% \\ \hline
+27 & [32, 16, 8] & glove-twitter-100.kv & 76.6770\% \\ \hline
+28 & [32, 16, 8] & glove-twitter-200.kv & 78.1913\% \\ \hline
+29 & [32, 8] & word2vec-google-news-300.kv & 76.7879\% \\ \hline
+30 & [32, 8] & glove-twitter-50.kv & 74.0919\% \\ \hline
+31 & [32, 8] & glove-twitter-100.kv & 76.4742\% \\ \hline
+32 & [32, 8] & glove-twitter-200.kv & 78.1442\% \\ \hline
+\end{tabular}
+\caption{FNN results with different architectures and embedding models}
+\label{table:fnn_results}
+\end{table}
